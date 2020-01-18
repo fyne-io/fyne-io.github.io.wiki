@@ -1,0 +1,32 @@
+The aim of this site re-structuring is to make the content more discoverable, easy to read but primarily to help people get started with Fyne. This will include easier getting started docs but should also cover more advanced topics.
+
+# Structure
+
+index.html -> Welcome, intro, vision, contact
+* blog/ (as it says)
+  * (year etc)
+  index.html
+* toolkit/ (mostly used to be "develop") - new "getting started" OS specific landing page
+  * your first app
+  * architecture
+  * widgets
+  * tutorials
+    - layouts
+    - extend widget
+    - etc
+  * testing
+  * releasing
+  * cross compiling
+* desktop/
+  * getting started
+  * modules
+  * screenshots
+* support/ (links to books, companies, sponsorship)
+
+
+# Other sites
+
+Content not included above:
+
+* tour.fyne.io - standalone tour site like the Go tour
+* apps.fyne.io - app browse for all the recommended Fyne apps
