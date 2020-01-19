@@ -5,7 +5,7 @@ The aim of this site re-structuring is to make the content more discoverable, ea
 index.html -> Welcome, intro, vision, contact
 * blog/ (as it says)
   * (year etc)
-* toolkit/ (mostly used to be "develop") - new "getting started" OS specific landing page
+* toolkit/ (mostly used to be "develop") - new "getting started" OS specific landing page - and link to tour.
   * your first app
   * architecture
   * widgets
