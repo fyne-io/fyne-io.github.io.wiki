@@ -5,17 +5,7 @@ The aim of this site re-structuring is to make the content more discoverable, ea
 index.html -> Welcome, intro, vision, contact
 * blog/ (as it says)
   * (year etc)
-* "develop"/ - new "getting started" OS specific landing page - and link to tour.
-  * your first app
-  * architecture
-  * widgets
-  * tutorials
-    - layouts
-    - extend widget
-    - etc
-  * testing
-  * releasing
-  * cross compiling
+* develop/ -> Redirects to develop.fyne.io
 * desktop/
   * getting started
   * modules
@@ -27,5 +17,17 @@ index.html -> Welcome, intro, vision, contact
 
 Content not included above:
 
-* tour.fyne.io - standalone tour site like the Go tour
 * apps.fyne.io - app browse for all the recommended Fyne apps
+* tour.fyne.io - standalone tour site like the Go tour -> redirects to developer.fyne.io/tour
+* develop.fyne.io - new "all docs" site :)
+  * "develop" - "getting started" OS specific landing page - and link to tour.
+    - your first app
+    - widgets
+    - testing
+    - releasing
+    - cross compiling
+  * architecture
+  * tutorials
+    - layouts
+    - extend widget
+    - etc
